@@ -12,7 +12,7 @@ To use this, take the **svi.jar** file and import it into your project. Boom, yo
 
 ## What's the deal? And Frames?
 
-The library functions, to its user, by allowing the creation of custom **Frames and Panels**. Frames house Panels, as well as starting the timer object to repaint the component regularly. **WindowFrame** is the only Frame subclass you can instantiate, and can be used naively by only adding Panels to it with the reservePanel(panelName, panel) function, or can be used to its full capacity by making multiple 'Windows' within it that Panels can be assigned to, allowing the hiding and showing of groups of Panels at once (via reservePanel(windowName, panelName, panel). A 'default' window is present by default to whom Panels are added if using the naive approach.
+The library functions, to its user, by allowing the creation of custom **Frames and Panels**. Frames house Panels, as well as starting the timer object to repaint the component regularly. **WindowFrame** is the only Frame subclass you can instantiate, and can be used naively by only adding Panels to it with the addPanel(panelName, panel) function, or can be used to its full capacity by making multiple 'Windows' within it that Panels can be assigned to, allowing the hiding and showing of groups of Panels at once (via addPanelToWindow(windowName, panelName, panel). A 'default' window is present by default to whom Panels are added if using the naive approach.
 
 ## What kinds of Panels are there?
 
@@ -58,7 +58,7 @@ To update details of an Element that are not just its position, you will need to
 
 ## Making my Panel visible?
 
-Once you have designed your ElementPanel, you can **add it** to your WindowFrame by using the function **reservePanel(windowName, panelName, panel)**, or if you are using a single default window, r**eservePanel(panelName, panel)**. If you are not using the default window, you will have to instruct the WindowFrame to **showActiveWindow(windowName)** to make those Panels visible; you also have **hideActiveWindow(windowName)** to make them disappear while still being available.
+Once you have designed your ElementPanel, you can **add it** to your WindowFrame by using the function **addPanelToWindow(windowName, panelName, panel)**, or if you are using a single default window, **addPanel(panelName, panel)**. If you are not using the default window, you will have to instruct the WindowFrame to **showActiveWindow(windowName)** to make those Panels visible; you also have **hideActiveWindow(windowName)** to make them disappear while still being available.
 
 ## We're done?
 
